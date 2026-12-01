@@ -7,6 +7,7 @@ import {
   ClipboardList,
   ClipboardCheck,
   BadgeDollarSign,
+  BookOpen,
   Route,
   Layers,
   LayoutDashboard,
@@ -70,6 +71,12 @@ const NAV_GROUPS: {
       { href: "/main/users", label: "Pengguna", feature: "users", Icon: UsersRound },
       { href: "/main/roles", label: "Akses Peran", feature: "roles", Icon: ShieldCheck },
       { href: "/main/activity-logs", label: "Log Aktivitas", feature: "activity_logs", Icon: ClipboardList },
+    ],
+  },
+  {
+    label: "BANTUAN",
+    items: [
+      { href: "/main/panduan", label: "Panduan Pengguna", Icon: BookOpen },
     ],
   },
 ];
